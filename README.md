@@ -1,6 +1,6 @@
 # Kamil Szczepanik
 
-Senior AI Engineer, product-minded, based in Dubai. I build LLM features end to end, from client brief to production, and prove they work with evals.
+Forward Deployed Engineer and Senior AI Engineer, based in Dubai. I work with clients to build LLM features end to end, from brief to production, and prove they work with evals.
 
 ## What I've shipped
 
